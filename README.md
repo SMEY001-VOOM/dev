@@ -1,13 +1,5 @@
-}ACTION(SQL
+}ACTION(SQL)
 CREATE TABLE IF-NOT-EXISTS EMPLOYEES)
-'NUMBER'PRIMARY KRY
-(ID INT,001
-NAME VAECHAR(100),))
-(ID)SMEY001>ACTION SQL TABLE{UPDATE EMPLOYEEES SET NAME(sudo SQL
-SQL=ID TABLE DEVELOPER"CODE"WHERE 100
-SQL
-Collapse table
-Domain
 Purpose
 go.microsoft.com
 Setup URL resolution
@@ -16,7 +8,7 @@ Setup URL resolution
 download.visualstudio.microsoft.com
 Setup packages download location
 download.microsoft.com
-Setup packages download location
+Setup packages download location"smey001"
 download.visualstudio.com
 Setup packages download location
 marketplace.visualstudio.com
